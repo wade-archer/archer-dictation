@@ -1,0 +1,8 @@
+# What you build, and the signature that's made for you the first time. Never share .signature
+/build/
+/.signature/
+# Only on the maker's Mac
+/private/
+/archive/
+.DS_Store
+__pycache__/
